@@ -1,0 +1,17 @@
+{
+  "k6": {
+    "totalRequests": 2824,
+    "totalIterations": 706,
+    "passed": 4368,
+    "failed": 2692,
+    "avgResponse": 203.38202861189808,
+    "p95": 451.842925,
+    "p99": 500.197235,
+    "requestRate": 13.438560785721432,
+    "throughput": 13.438560785721432,
+    "dataSent": 449026,
+    "dataReceived": 1434267,
+    "vus": 20,
+    "duration": 210141.5505
+  }
+}

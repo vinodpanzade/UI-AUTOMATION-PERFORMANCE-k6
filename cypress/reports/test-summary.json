@@ -1,0 +1,8 @@
+{
+  "cypress": {
+    "totalTests": 10,
+    "passed": 8,
+    "failed": 0,
+    "duration": 89.34
+  }
+}

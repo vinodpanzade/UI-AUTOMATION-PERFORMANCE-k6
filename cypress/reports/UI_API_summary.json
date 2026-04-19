@@ -1,0 +1,14 @@
+{
+  "Concurrent API Users": 0,
+  "API Requests": 0,
+  "API Success Rate (%)": "100.00",
+  "UI Checks Passed": 0,
+  "Elements Validated": 0,
+  "Interactions Tested": 0,
+  "First Contentful Paint (ms)": 0,
+  "Largest Contentful Paint (ms)": 0,
+  "Time to Interactive (ms)": 0,
+  "UI Responsiveness": "Good",
+  "Visual Stability (CLS)": 0,
+  "Functionality": "Working"
+}

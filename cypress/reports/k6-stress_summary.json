@@ -1,0 +1,17 @@
+{
+  "testDuration": 600698.5918,
+  "peakVUs": 200,
+  "maxThroughput": 235.14954409453634,
+  "avgResponse": 222.10328635578463,
+  "maxResponse": 1832.0008,
+  "avgPeak": 222.10328635578463,
+  "p95Peak": 516.64339,
+  "totalRequests": 141254,
+  "totalIterations": 40387,
+  "breakingPoint": "Not Reached",
+  "degradationPoint": "Yes",
+  "recoveryTime": "N/A",
+  "at50VUs": "Check detailed JSON",
+  "at100VUs": "Check detailed JSON",
+  "at200VUs": "Check detailed JSON"
+}

@@ -1,0 +1,697 @@
+[
+  {
+    "type": "pageLoad",
+    "scenario": "multi-user-journey",
+    "page": "Homepage",
+    "pageLoadTime": 175,
+    "metric": "Page Load Time",
+    "timestamp": "2026-04-12T05:33:23.791Z"
+  },
+  {
+    "type": "apiCall",
+    "endpoint": "http://localhost:3000/api/products",
+    "method": "GET",
+    "apiResponseTime": 0,
+    "scenario": "multi-user-journey",
+    "statusCode": 304,
+    "metric": "API Response Time",
+    "timestamp": "2026-04-12T05:33:23.930Z"
+  },
+  {
+    "type": "apiCall",
+    "endpoint": "http://localhost:3000/api/cart/session_0wu5wsi8l",
+    "method": "GET",
+    "apiResponseTime": 0,
+    "scenario": "multi-user-journey",
+    "statusCode": 200,
+    "metric": "API Response Time",
+    "timestamp": "2026-04-12T05:33:24.124Z"
+  },
+  {
+    "type": "pageMetrics",
+    "scenario": "multi-user-journey",
+    "context": "Homepage Loaded",
+    "pageLoadTime": 174.59999990463257,
+    "apiCallCount": 2,
+    "userActionCount": 1,
+    "averageApiTime": 230.89999985694885,
+    "metric": "Page Metrics Summary",
+    "timestamp": "2026-04-12T05:33:24.457Z"
+  },
+  {
+    "type": "apiCall",
+    "endpoint": "http://localhost:3000/api/cart/session_0wu5wsi8l",
+    "method": "POST",
+    "apiResponseTime": 0,
+    "scenario": "multi-user-journey",
+    "statusCode": 200,
+    "metric": "API Response Time",
+    "timestamp": "2026-04-12T05:33:25.630Z"
+  },
+  {
+    "type": "pageMetrics",
+    "scenario": "multi-user-journey",
+    "context": "Products Added to Cart",
+    "pageLoadTime": 174.59999990463257,
+    "apiCallCount": 3,
+    "userActionCount": 2,
+    "averageApiTime": 371.8000000317891,
+    "metric": "Page Metrics Summary",
+    "timestamp": "2026-04-12T05:33:25.881Z"
+  },
+  {
+    "type": "userInteraction",
+    "scenario": "multi-user-journey",
+    "action": "Open Cart",
+    "duration": 366,
+    "metric": "User Interaction Time",
+    "timestamp": "2026-04-12T05:33:26.401Z"
+  },
+  {
+    "type": "userInteraction",
+    "scenario": "multi-user-journey",
+    "action": "Open Checkout",
+    "duration": 232,
+    "metric": "User Interaction Time",
+    "timestamp": "2026-04-12T05:33:26.859Z"
+  },
+  {
+    "type": "userInteraction",
+    "scenario": "multi-user-journey",
+    "action": "Fill Checkout Form",
+    "duration": 2964,
+    "metric": "User Interaction Time",
+    "timestamp": "2026-04-12T05:33:29.907Z"
+  },
+  {
+    "type": "userInteraction",
+    "scenario": "multi-user-journey",
+    "action": "Place Order",
+    "duration": 233,
+    "metric": "User Interaction Time",
+    "timestamp": "2026-04-12T05:33:30.618Z"
+  },
+  {
+    "type": "apiCall",
+    "endpoint": "http://localhost:3000/api/checkout/session_0wu5wsi8l",
+    "method": "POST",
+    "apiResponseTime": 0,
+    "scenario": "multi-user-journey",
+    "statusCode": 200,
+    "metric": "API Response Time",
+    "timestamp": "2026-04-12T05:33:30.868Z"
+  },
+  {
+    "type": "pageMetrics",
+    "scenario": "multi-user-journey",
+    "context": "Order Placed Successfully",
+    "pageLoadTime": 174.59999990463257,
+    "apiCallCount": 5,
+    "userActionCount": 6,
+    "averageApiTime": 370.92000007629395,
+    "metric": "Page Metrics Summary",
+    "timestamp": "2026-04-12T05:33:31.131Z"
+  },
+  {
+    "type": "userInteraction",
+    "scenario": "multi-user-journey",
+    "action": "Continue Shopping",
+    "duration": 233,
+    "metric": "User Interaction Time",
+    "timestamp": "2026-04-12T05:33:31.533Z"
+  },
+  {
+    "type": "apiCall",
+    "endpoint": "http://localhost:3000/api/cart/session_0wu5wsi8l",
+    "method": "POST",
+    "apiResponseTime": 0,
+    "scenario": "multi-user-journey",
+    "statusCode": 200,
+    "metric": "API Response Time",
+    "timestamp": "2026-04-12T05:33:32.169Z"
+  },
+  {
+    "type": "pageMetrics",
+    "scenario": "multi-user-journey",
+    "context": "Products Added to Cart",
+    "pageLoadTime": 174.59999990463257,
+    "apiCallCount": 7,
+    "userActionCount": 10,
+    "averageApiTime": 339.971428666796,
+    "metric": "Page Metrics Summary",
+    "timestamp": "2026-04-12T05:33:32.450Z"
+  },
+  {
+    "type": "userInteraction",
+    "scenario": "multi-user-journey",
+    "action": "Open Cart",
+    "duration": 317,
+    "metric": "User Interaction Time",
+    "timestamp": "2026-04-12T05:33:32.955Z"
+  },
+  {
+    "type": "userInteraction",
+    "scenario": "multi-user-journey",
+    "action": "Open Checkout",
+    "duration": 325,
+    "metric": "User Interaction Time",
+    "timestamp": "2026-04-12T05:33:33.825Z"
+  },
+  {
+    "type": "userInteraction",
+    "scenario": "multi-user-journey",
+    "action": "Fill Checkout Form",
+    "duration": 4092,
+    "metric": "User Interaction Time",
+    "timestamp": "2026-04-12T05:33:38.013Z"
+  },
+  {
+    "type": "userInteraction",
+    "scenario": "multi-user-journey",
+    "action": "Place Order",
+    "duration": 644,
+    "metric": "User Interaction Time",
+    "timestamp": "2026-04-12T05:33:38.973Z"
+  },
+  {
+    "type": "apiCall",
+    "endpoint": "http://localhost:3000/api/checkout/session_0wu5wsi8l",
+    "method": "POST",
+    "apiResponseTime": 0,
+    "scenario": "multi-user-journey",
+    "statusCode": 200,
+    "metric": "API Response Time",
+    "timestamp": "2026-04-12T05:33:39.331Z"
+  },
+  {
+    "type": "pageMetrics",
+    "scenario": "multi-user-journey",
+    "context": "Order Placed Successfully",
+    "pageLoadTime": 174.59999990463257,
+    "apiCallCount": 9,
+    "userActionCount": 14,
+    "averageApiTime": 363.00000005298193,
+    "metric": "Page Metrics Summary",
+    "timestamp": "2026-04-12T05:33:39.867Z"
+  },
+  {
+    "type": "userInteraction",
+    "scenario": "multi-user-journey",
+    "action": "Continue Shopping",
+    "duration": 467,
+    "metric": "User Interaction Time",
+    "timestamp": "2026-04-12T05:33:40.686Z"
+  },
+  {
+    "type": "apiCall",
+    "endpoint": "http://localhost:3000/api/cart/session_0wu5wsi8l",
+    "method": "POST",
+    "apiResponseTime": 0,
+    "scenario": "multi-user-journey",
+    "statusCode": 200,
+    "metric": "API Response Time",
+    "timestamp": "2026-04-12T05:33:42.005Z"
+  },
+  {
+    "type": "pageMetrics",
+    "scenario": "multi-user-journey",
+    "context": "Products Added to Cart",
+    "pageLoadTime": 174.59999990463257,
+    "apiCallCount": 11,
+    "userActionCount": 18,
+    "averageApiTime": 393.5727273334156,
+    "metric": "Page Metrics Summary",
+    "timestamp": "2026-04-12T05:33:42.502Z"
+  },
+  {
+    "type": "userInteraction",
+    "scenario": "multi-user-journey",
+    "action": "Open Cart",
+    "duration": 431,
+    "metric": "User Interaction Time",
+    "timestamp": "2026-04-12T05:33:43.661Z"
+  },
+  {
+    "type": "userInteraction",
+    "scenario": "multi-user-journey",
+    "action": "Open Checkout",
+    "duration": 582,
+    "metric": "User Interaction Time",
+    "timestamp": "2026-04-12T05:33:44.683Z"
+  },
+  {
+    "type": "userInteraction",
+    "scenario": "multi-user-journey",
+    "action": "Fill Checkout Form",
+    "duration": 4310,
+    "metric": "User Interaction Time",
+    "timestamp": "2026-04-12T05:33:49.301Z"
+  },
+  {
+    "type": "userInteraction",
+    "scenario": "multi-user-journey",
+    "action": "Place Order",
+    "duration": 537,
+    "metric": "User Interaction Time",
+    "timestamp": "2026-04-12T05:33:50.150Z"
+  },
+  {
+    "type": "apiCall",
+    "endpoint": "http://localhost:3000/api/checkout/session_0wu5wsi8l",
+    "method": "POST",
+    "apiResponseTime": 0,
+    "scenario": "multi-user-journey",
+    "statusCode": 200,
+    "metric": "API Response Time",
+    "timestamp": "2026-04-12T05:33:50.422Z"
+  },
+  {
+    "type": "pageMetrics",
+    "scenario": "multi-user-journey",
+    "context": "Order Placed Successfully",
+    "pageLoadTime": 174.59999990463257,
+    "apiCallCount": 13,
+    "userActionCount": 22,
+    "averageApiTime": 432.76923084259033,
+    "metric": "Page Metrics Summary",
+    "timestamp": "2026-04-12T05:33:51.072Z"
+  },
+  {
+    "type": "userInteraction",
+    "scenario": "multi-user-journey",
+    "action": "Continue Shopping",
+    "duration": 359,
+    "metric": "User Interaction Time",
+    "timestamp": "2026-04-12T05:33:51.771Z"
+  },
+  {
+    "type": "apiCall",
+    "endpoint": "http://localhost:3000/api/cart/session_0wu5wsi8l",
+    "method": "POST",
+    "apiResponseTime": 0,
+    "scenario": "multi-user-journey",
+    "statusCode": 200,
+    "metric": "API Response Time",
+    "timestamp": "2026-04-12T05:33:52.755Z"
+  },
+  {
+    "type": "pageMetrics",
+    "scenario": "multi-user-journey",
+    "context": "Products Added to Cart",
+    "pageLoadTime": 174.59999990463257,
+    "apiCallCount": 15,
+    "userActionCount": 26,
+    "averageApiTime": 426.1666666984558,
+    "metric": "Page Metrics Summary",
+    "timestamp": "2026-04-12T05:33:53.475Z"
+  },
+  {
+    "type": "userInteraction",
+    "scenario": "multi-user-journey",
+    "action": "Open Cart",
+    "duration": 609,
+    "metric": "User Interaction Time",
+    "timestamp": "2026-04-12T05:33:54.306Z"
+  },
+  {
+    "type": "userInteraction",
+    "scenario": "multi-user-journey",
+    "action": "Open Checkout",
+    "duration": 342,
+    "metric": "User Interaction Time",
+    "timestamp": "2026-04-12T05:33:54.994Z"
+  },
+  {
+    "type": "userInteraction",
+    "scenario": "multi-user-journey",
+    "action": "Fill Checkout Form",
+    "duration": 3890,
+    "metric": "User Interaction Time",
+    "timestamp": "2026-04-12T05:33:59.039Z"
+  },
+  {
+    "type": "userInteraction",
+    "scenario": "multi-user-journey",
+    "action": "Place Order",
+    "duration": 495,
+    "metric": "User Interaction Time",
+    "timestamp": "2026-04-12T05:34:00.019Z"
+  },
+  {
+    "type": "apiCall",
+    "endpoint": "http://localhost:3000/api/checkout/session_0wu5wsi8l",
+    "method": "POST",
+    "apiResponseTime": 0,
+    "scenario": "multi-user-journey",
+    "statusCode": 200,
+    "metric": "API Response Time",
+    "timestamp": "2026-04-12T05:34:00.433Z"
+  },
+  {
+    "type": "pageMetrics",
+    "scenario": "multi-user-journey",
+    "context": "Order Placed Successfully",
+    "pageLoadTime": 174.59999990463257,
+    "apiCallCount": 17,
+    "userActionCount": 30,
+    "averageApiTime": 412.10000001682954,
+    "metric": "Page Metrics Summary",
+    "timestamp": "2026-04-12T05:34:00.972Z"
+  },
+  {
+    "type": "userInteraction",
+    "scenario": "multi-user-journey",
+    "action": "Continue Shopping",
+    "duration": 383,
+    "metric": "User Interaction Time",
+    "timestamp": "2026-04-12T05:34:01.637Z"
+  },
+  {
+    "type": "apiCall",
+    "endpoint": "http://localhost:3000/api/cart/session_0wu5wsi8l",
+    "method": "POST",
+    "apiResponseTime": 0,
+    "scenario": "multi-user-journey",
+    "statusCode": 200,
+    "metric": "API Response Time",
+    "timestamp": "2026-04-12T05:34:02.683Z"
+  },
+  {
+    "type": "pageMetrics",
+    "scenario": "multi-user-journey",
+    "context": "Products Added to Cart",
+    "pageLoadTime": 174.59999990463257,
+    "apiCallCount": 19,
+    "userActionCount": 34,
+    "averageApiTime": 406.9631578796788,
+    "metric": "Page Metrics Summary",
+    "timestamp": "2026-04-12T05:34:03.407Z"
+  },
+  {
+    "type": "userInteraction",
+    "scenario": "multi-user-journey",
+    "action": "Open Cart",
+    "duration": 585,
+    "metric": "User Interaction Time",
+    "timestamp": "2026-04-12T05:34:04.282Z"
+  },
+  {
+    "type": "userInteraction",
+    "scenario": "multi-user-journey",
+    "action": "Open Checkout",
+    "duration": 409,
+    "metric": "User Interaction Time",
+    "timestamp": "2026-04-12T05:34:05.121Z"
+  },
+  {
+    "type": "userInteraction",
+    "scenario": "multi-user-journey",
+    "action": "Fill Checkout Form",
+    "duration": 4428,
+    "metric": "User Interaction Time",
+    "timestamp": "2026-04-12T05:34:09.840Z"
+  },
+  {
+    "type": "userInteraction",
+    "scenario": "multi-user-journey",
+    "action": "Place Order",
+    "duration": 642,
+    "metric": "User Interaction Time",
+    "timestamp": "2026-04-12T05:34:10.890Z"
+  },
+  {
+    "type": "apiCall",
+    "endpoint": "http://localhost:3000/api/checkout/session_0wu5wsi8l",
+    "method": "POST",
+    "apiResponseTime": 0,
+    "scenario": "multi-user-journey",
+    "statusCode": 200,
+    "metric": "API Response Time",
+    "timestamp": "2026-04-12T05:34:11.330Z"
+  },
+  {
+    "type": "pageMetrics",
+    "scenario": "multi-user-journey",
+    "context": "Order Placed Successfully",
+    "pageLoadTime": 174.59999990463257,
+    "apiCallCount": 21,
+    "userActionCount": 38,
+    "averageApiTime": 401.67142854418074,
+    "metric": "Page Metrics Summary",
+    "timestamp": "2026-04-12T05:34:12.177Z"
+  },
+  {
+    "type": "userInteraction",
+    "scenario": "multi-user-journey",
+    "action": "Continue Shopping",
+    "duration": 520,
+    "metric": "User Interaction Time",
+    "timestamp": "2026-04-12T05:34:13.071Z"
+  },
+  {
+    "type": "apiCall",
+    "endpoint": "http://localhost:3000/api/cart/session_0wu5wsi8l",
+    "method": "POST",
+    "apiResponseTime": 0,
+    "scenario": "multi-user-journey",
+    "statusCode": 200,
+    "metric": "API Response Time",
+    "timestamp": "2026-04-12T05:34:14.581Z"
+  },
+  {
+    "type": "pageMetrics",
+    "scenario": "multi-user-journey",
+    "context": "Products Added to Cart",
+    "pageLoadTime": 174.59999990463257,
+    "apiCallCount": 23,
+    "userActionCount": 42,
+    "averageApiTime": 428.047826041346,
+    "metric": "Page Metrics Summary",
+    "timestamp": "2026-04-12T05:34:15.194Z"
+  },
+  {
+    "type": "userInteraction",
+    "scenario": "multi-user-journey",
+    "action": "Open Cart",
+    "duration": 721,
+    "metric": "User Interaction Time",
+    "timestamp": "2026-04-12T05:34:16.289Z"
+  },
+  {
+    "type": "userInteraction",
+    "scenario": "multi-user-journey",
+    "action": "Open Checkout",
+    "duration": 408,
+    "metric": "User Interaction Time",
+    "timestamp": "2026-04-12T05:34:17.183Z"
+  },
+  {
+    "type": "userInteraction",
+    "scenario": "multi-user-journey",
+    "action": "Fill Checkout Form",
+    "duration": 4256,
+    "metric": "User Interaction Time",
+    "timestamp": "2026-04-12T05:34:21.763Z"
+  },
+  {
+    "type": "userInteraction",
+    "scenario": "multi-user-journey",
+    "action": "Place Order",
+    "duration": 575,
+    "metric": "User Interaction Time",
+    "timestamp": "2026-04-12T05:34:22.803Z"
+  },
+  {
+    "type": "apiCall",
+    "endpoint": "http://localhost:3000/api/checkout/session_0wu5wsi8l",
+    "method": "POST",
+    "apiResponseTime": 0,
+    "scenario": "multi-user-journey",
+    "statusCode": 200,
+    "metric": "API Response Time",
+    "timestamp": "2026-04-12T05:34:23.398Z"
+  },
+  {
+    "type": "pageMetrics",
+    "scenario": "multi-user-journey",
+    "context": "Order Placed Successfully",
+    "pageLoadTime": 174.59999990463257,
+    "apiCallCount": 25,
+    "userActionCount": 46,
+    "averageApiTime": 433.67599994659423,
+    "metric": "Page Metrics Summary",
+    "timestamp": "2026-04-12T05:34:24.151Z"
+  },
+  {
+    "type": "userInteraction",
+    "scenario": "multi-user-journey",
+    "action": "Continue Shopping",
+    "duration": 766,
+    "metric": "User Interaction Time",
+    "timestamp": "2026-04-12T05:34:25.298Z"
+  },
+  {
+    "type": "apiCall",
+    "endpoint": "http://localhost:3000/api/cart/session_0wu5wsi8l",
+    "method": "POST",
+    "apiResponseTime": 0,
+    "scenario": "multi-user-journey",
+    "statusCode": 200,
+    "metric": "API Response Time",
+    "timestamp": "2026-04-12T05:34:26.566Z"
+  },
+  {
+    "type": "pageMetrics",
+    "scenario": "multi-user-journey",
+    "context": "Products Added to Cart",
+    "pageLoadTime": 174.59999990463257,
+    "apiCallCount": 27,
+    "userActionCount": 50,
+    "averageApiTime": 439.5666666030884,
+    "metric": "Page Metrics Summary",
+    "timestamp": "2026-04-12T05:34:27.184Z"
+  },
+  {
+    "type": "userInteraction",
+    "scenario": "multi-user-journey",
+    "action": "Open Cart",
+    "duration": 663,
+    "metric": "User Interaction Time",
+    "timestamp": "2026-04-12T05:34:28.241Z"
+  },
+  {
+    "type": "userInteraction",
+    "scenario": "multi-user-journey",
+    "action": "Open Checkout",
+    "duration": 507,
+    "metric": "User Interaction Time",
+    "timestamp": "2026-04-12T05:34:29.263Z"
+  },
+  {
+    "type": "userInteraction",
+    "scenario": "multi-user-journey",
+    "action": "Fill Checkout Form",
+    "duration": 4970,
+    "metric": "User Interaction Time",
+    "timestamp": "2026-04-12T05:34:34.848Z"
+  },
+  {
+    "type": "userInteraction",
+    "scenario": "multi-user-journey",
+    "action": "Place Order",
+    "duration": 655,
+    "metric": "User Interaction Time",
+    "timestamp": "2026-04-12T05:34:35.884Z"
+  },
+  {
+    "type": "apiCall",
+    "endpoint": "http://localhost:3000/api/checkout/session_0wu5wsi8l",
+    "method": "POST",
+    "apiResponseTime": 0,
+    "scenario": "multi-user-journey",
+    "statusCode": 200,
+    "metric": "API Response Time",
+    "timestamp": "2026-04-12T05:34:36.430Z"
+  },
+  {
+    "type": "pageMetrics",
+    "scenario": "multi-user-journey",
+    "context": "Order Placed Successfully",
+    "pageLoadTime": 174.59999990463257,
+    "apiCallCount": 29,
+    "userActionCount": 54,
+    "averageApiTime": 451.4344827060042,
+    "metric": "Page Metrics Summary",
+    "timestamp": "2026-04-12T05:34:37.499Z"
+  },
+  {
+    "type": "userInteraction",
+    "scenario": "multi-user-journey",
+    "action": "Continue Shopping",
+    "duration": 536,
+    "metric": "User Interaction Time",
+    "timestamp": "2026-04-12T05:34:38.489Z"
+  },
+  {
+    "type": "apiCall",
+    "endpoint": "http://localhost:3000/api/cart/session_0wu5wsi8l",
+    "method": "POST",
+    "apiResponseTime": 0,
+    "scenario": "multi-user-journey",
+    "statusCode": 200,
+    "metric": "API Response Time",
+    "timestamp": "2026-04-12T05:34:39.937Z"
+  },
+  {
+    "type": "pageMetrics",
+    "scenario": "multi-user-journey",
+    "context": "Products Added to Cart",
+    "pageLoadTime": 174.59999990463257,
+    "apiCallCount": 31,
+    "userActionCount": 58,
+    "averageApiTime": 445.0161289861125,
+    "metric": "Page Metrics Summary",
+    "timestamp": "2026-04-12T05:34:40.613Z"
+  },
+  {
+    "type": "userInteraction",
+    "scenario": "multi-user-journey",
+    "action": "Open Cart",
+    "duration": 739,
+    "metric": "User Interaction Time",
+    "timestamp": "2026-04-12T05:34:41.802Z"
+  },
+  {
+    "type": "userInteraction",
+    "scenario": "multi-user-journey",
+    "action": "Open Checkout",
+    "duration": 814,
+    "metric": "User Interaction Time",
+    "timestamp": "2026-04-12T05:34:43.419Z"
+  },
+  {
+    "type": "userInteraction",
+    "scenario": "multi-user-journey",
+    "action": "Fill Checkout Form",
+    "duration": 5410,
+    "metric": "User Interaction Time",
+    "timestamp": "2026-04-12T05:34:49.065Z"
+  },
+  {
+    "type": "userInteraction",
+    "scenario": "multi-user-journey",
+    "action": "Place Order",
+    "duration": 717,
+    "metric": "User Interaction Time",
+    "timestamp": "2026-04-12T05:34:50.402Z"
+  },
+  {
+    "type": "apiCall",
+    "endpoint": "http://localhost:3000/api/checkout/session_0wu5wsi8l",
+    "method": "POST",
+    "apiResponseTime": 0,
+    "scenario": "multi-user-journey",
+    "statusCode": 200,
+    "metric": "API Response Time",
+    "timestamp": "2026-04-12T05:34:50.810Z"
+  },
+  {
+    "type": "pageMetrics",
+    "scenario": "multi-user-journey",
+    "context": "Order Placed Successfully",
+    "pageLoadTime": 174.59999990463257,
+    "apiCallCount": 33,
+    "userActionCount": 62,
+    "averageApiTime": 442.9242423808936,
+    "metric": "Page Metrics Summary",
+    "timestamp": "2026-04-12T05:34:51.380Z"
+  },
+  {
+    "type": "userInteraction",
+    "scenario": "multi-user-journey",
+    "action": "Continue Shopping",
+    "duration": 553,
+    "metric": "User Interaction Time",
+    "timestamp": "2026-04-12T05:34:52.359Z"
+  }
+]
